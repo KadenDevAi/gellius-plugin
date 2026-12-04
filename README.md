@@ -32,7 +32,7 @@ In Claude Code:
 The plugin starts Gellius's own program (`Gellius.app/Contents/MacOS/cortive-desktop --mcp`).
 That program talks only to the Gellius app running on your Mac, over a private socket that only
 your account can use. It opens no network port and connects to no server. The plugin holds no
-copy of Gellius: just a short launcher script, readable in [`scripts/gellius-mcp`](scripts/gellius-mcp),
+copy of Gellius: just a short launcher script, readable in [`scripts/gellius-mcp.sh`](scripts/gellius-mcp.sh),
 and a skill that tells Claude when to search.
 
 Three tools, all read-only:

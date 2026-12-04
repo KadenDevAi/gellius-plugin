@@ -2,7 +2,9 @@
   "mcpServers": {
     "gellius": {
       "command": "/bin/sh",
-      "args": ["${CLAUDE_PLUGIN_ROOT}/scripts/gellius-mcp"]
+      "args": [
+        "${CLAUDE_PLUGIN_ROOT}/scripts/gellius-mcp.sh"
+      ]
     }
   }
 }
