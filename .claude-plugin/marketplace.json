@@ -1,0 +1,15 @@
+{
+  "name": "gellius",
+  "description": "Gellius for Claude: search what you saved in Gellius, privately, on your Mac.",
+  "owner": {
+    "name": "Gellius",
+    "email": "support@gellius.app"
+  },
+  "plugins": [
+    {
+      "name": "gellius",
+      "source": "./",
+      "description": "Search and read what you saved in Gellius, the private save-and-find app for your Mac. Read-only and local."
+    }
+  ]
+}
