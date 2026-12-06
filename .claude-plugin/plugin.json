@@ -1,7 +1,7 @@
 {
   "name": "gellius",
   "displayName": "Gellius",
-  "version": "0.2.7",
+  "version": "0.2.8",
   "description": "Search and read what you saved in Gellius, the private save-and-find app for your Mac. Read-only and local: nothing leaves your Mac through Gellius.",
   "icon": ".claude-plugin/icon.png",
   "author": {
