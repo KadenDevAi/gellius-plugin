@@ -51,7 +51,7 @@ delete your saves.
 - Collections, sites and kinds you keep out in **Settings ▸ AI Apps** never reach Claude, not
   even their titles.
 - Passwords, keys and card numbers are masked before Claude sees a save.
-- **Settings ▸ What AI Apps Read** lists every save an AI app read, kept on your Mac for 90 days.
+- **Settings ▸ What AI Apps Read** shows the saves AI apps read most recently. The record stays on your Mac for 90 days.
 - What Claude reads goes to Claude and Anthropic like anything else in your conversation, so
   turn AI apps on only if you're happy with that.
 
